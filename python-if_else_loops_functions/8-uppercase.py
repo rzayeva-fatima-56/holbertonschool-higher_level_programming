@@ -5,6 +5,6 @@ def uppercase(c):
         s = c[i]
         if(s >= 'a' and s <= 'z'):
             s = chr(ord(s) - (ord('a') - ord('A')))
-            result += s
+        result += s
     print("{}".format(result))
 
